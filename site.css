@@ -234,13 +234,24 @@ h1, h2, h3 {font-weight: 600; text-wrap: balance}
 .affiliation {border-top: 1px solid #3b4346; min-height: 58px; font-size: .86rem; color: var(--hero-copy); gap: 12px}
 .affiliation a {font-size: inherit; text-align: right}
 
-/* Each teaser is plain content. No link, hover hint, hidden detail or download. */
+/* The whole card links to its short project introduction. */
 .work {padding: clamp(54px, 6vw, 100px) 0}
 .sectionhead {margin-bottom: 30px; align-items: baseline; gap: 12px}
 .label {color: var(--muted)}
 h2 {font-size: clamp(2.5rem, 4.4vw, 5rem); letter-spacing: -.055em; line-height: 1.06}
 .cards {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(16px, 2.3vw, 40px)}
-.card {min-width: 0; display: flex; flex-direction: column; align-items: start}
+.card {min-width: 0; display: flex; flex-direction: column; align-items: start; gap: 0}
+.card:focus-visible {outline-offset: 6px; border-radius: var(--radius-md)}
+.read {
+  justify-self: start;
+  margin-top: auto;
+  padding-top: 18px;
+  font-size: var(--text-subhead);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.card:focus-visible .read {text-decoration-thickness: 2px}
 @supports (grid-template-rows: subgrid) {
   .card {display: grid; grid-row: span 5; grid-template-rows: subgrid; grid-template-columns: minmax(0, 1fr)}
 }
@@ -275,11 +286,14 @@ footer {padding-bottom: env(safe-area-inset-bottom)}
 .preview p {font-size: clamp(1.125rem, 1.7vw, 1.4rem); max-width: 36em}
 .preview .status {font-size: 1.125rem; margin-top: 24px}
 @media (hover: hover) {
+  .card:hover .read {text-decoration-thickness: 2px}
   nav a:hover, .affiliation a:hover, .foot a:hover {color: var(--lime); text-decoration: underline}
   .action:hover {background: #ebffb3}
   .links a:hover, .back:hover {text-decoration-color: currentColor}
 }
 @media (prefers-reduced-motion: no-preference) {
+  .thumb img {transition: transform var(--dur-base) var(--ease-sheet)}
+  .card:is(:hover, :focus-visible) img {transform: scale(1.025)}
   .intro {animation: appear var(--dur-base) var(--ease-sheet)}
   @keyframes appear {from {opacity: .65; transform: translateY(5px)}}
   .action svg {transition: transform .2s ease-out}
