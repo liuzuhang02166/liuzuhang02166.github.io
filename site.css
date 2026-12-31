@@ -1,12 +1,339 @@
-:root{--night:#0e1418;--paper:#fafbf7;--ink:#172021;--muted:#475456;--lime:#ddf58b;--line:#c6ccc4;color:var(--ink);background:var(--paper);font-family:Arial,Helvetica,sans-serif;font-synthesis:none}
-*{box-sizing:border-box}body,figure,p,h1,h2,h3,dl,dd{margin:0}a{color:inherit;text-underline-offset:.24em}a:focus-visible{outline:3px solid #e07838;outline-offset:5px}html{scroll-behavior:smooth}.wrap{width:min(90%,1560px);margin-inline:auto}.skip{position:fixed;left:1rem;top:-8rem;z-index:5;background:white;padding:1rem}.skip:focus{top:1rem}
-header,.hero,.detail{color:#f6f8ef;background:var(--night)}.bar,.affiliation,.foot,.sectionhead,.links{display:flex;align-items:center;justify-content:space-between}.bar{min-height:74px;border-bottom:1px solid #3b4346}.identity,nav a,.action,.affiliation a,.read,.card,.foot a,.next a{text-decoration:none}.identity{display:flex;align-items:center;gap:12px;font-size:1.32rem;font-weight:650;letter-spacing:-.05em}.mark{display:flex;align-items:end;gap:3px;transform:skewY(-13deg);height:23px}.mark i{background:var(--lime);display:block;width:6px;height:11px}.mark i:nth-child(2){height:20px}.mark i:nth-child(3){height:15px}nav{display:flex;gap:clamp(14px,3vw,52px);align-items:center}nav a,.affiliation a,.foot a{padding-block:14px;font-size:.94rem}nav a:hover,.affiliation a:hover,.foot a:hover{text-decoration:underline}.labnav{border-left:1px solid #546062;padding-left:clamp(14px,3vw,50px);color:var(--lime)}
-.herogrid{display:grid;grid-template-columns:40% 60%;align-items:center;min-height:clamp(520px,66vh,790px);position:relative}.intro{padding-block:55px;z-index:1}.eyebrow,.label,figcaption,dt,.affiliation{font-family:Consolas,'Courier New',monospace}.eyebrow,.label,dt{text-transform:uppercase;letter-spacing:.085em;font-size:.8rem;line-height:1.6}.eyebrow{color:var(--lime);display:flex;align-items:center;gap:12px}.rule{width:27px;height:2px;background:var(--lime)}h1,h2,h3{font-weight:500}.hero h1{font-size:clamp(5.3rem,8.75vw,9rem);letter-spacing:-.085em;line-height:.85;margin:28px 0}.sq{display:inline-block;width:.12em;height:.12em;background:var(--lime);margin-left:.1em}.summary{font-size:clamp(1.08rem,1.48vw,1.43rem);line-height:1.46;max-width:30em;color:#d6ddda;text-wrap:pretty}.action{display:inline-flex;align-items:center;min-height:44px;background:var(--lime);color:var(--night);font-weight:600;margin-top:26px;padding:12px 21px;border-radius:2px;transition:background .18s,transform .18s}.action:hover{background:#ebffb3;transform:translateY(-2px)}.city{width:113%;margin-left:-8%;position:relative;align-self:stretch;display:grid;align-content:center}.city img{width:100%;height:auto;display:block}.city figcaption{position:absolute;right:5%;bottom:20px}.city:before,.city:after{content:'+';position:absolute;color:#8b9a97;font:18px Consolas,monospace}.city:before{top:7%;left:5%}.city:after{right:4%;top:7%}figcaption{font-size:.78rem;color:#a6b2af}.affiliation{border-top:1px solid #3b4346;min-height:58px;font-size:.86rem;color:#c7cfcb}.affiliation a{font-size:inherit}
-.work{padding:clamp(54px,6vw,100px) 0}.sectionhead{margin-bottom:30px;align-items:baseline}.sectionhead .label{color:var(--muted)}h2{font-size:clamp(2.5rem,4.4vw,5rem);letter-spacing:-.068em;line-height:1.04}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.3vw,40px)}.card{min-width:0;display:flex;flex-direction:column;align-items:flex-start}.thumb{width:100%;overflow:hidden;margin-bottom:20px}.thumb img{display:block;width:100%;height:auto;transition:transform .35s}.card:hover img{transform:scale(1.025)}.card .label{color:var(--muted)}h3{font-size:clamp(1.6rem,2.3vw,2.65rem);letter-spacing:-.058em;line-height:1.08;margin:8px 0 12px}.card p,.about p,.notes p{line-height:1.55;color:var(--muted);text-wrap:pretty}.read{border-bottom:1px solid;margin-top:auto;padding-top:18px;font-size:.95rem}.card:hover .read{border-bottom-width:2px}.about,.notes{display:grid;grid-template-columns:1fr 1.65fr;gap:7%;padding-block:clamp(56px,7vw,105px);border-top:1px solid var(--line)}.about p{max-width:42em;font-size:1.1rem;margin-bottom:17px}.about .lead{font-size:clamp(1.55rem,2.5vw,2.8rem);line-height:1.18;letter-spacing:-.04em;color:var(--ink)}.links{justify-content:flex-start;gap:22px;flex-wrap:wrap}.links a{padding-block:12px}
-footer{background:var(--night);color:#dee5df}.foot{gap:15px;padding-block:20px;font-size:.87rem}.foot b{font-size:1.15rem;letter-spacing:-.04em}.foot span{color:#b8c3be}.detailgrid{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding-block:55px}.back{display:inline-block;margin-bottom:40px;font-size:.95rem}.detail h1{font-size:clamp(3.3rem,5.9vw,6rem);line-height:.96;letter-spacing:-.069em;margin:18px 0}.detail figure img{display:block;width:100%;height:auto}.detail figcaption{text-align:right;margin-top:9px}.notes{grid-template-columns:1.65fr 1fr;border:none}.notes h2{font-size:2.4rem;margin-bottom:22px}.notes p{margin-bottom:15px;font-size:1.15rem}.notes dt{color:var(--muted);border-top:1px solid var(--line);padding-top:12px}.notes dd{margin:5px 0 18px}.next{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid var(--line);padding-block:30px}.next a{font-size:1.25rem;text-decoration:underline}
-@media(prefers-reduced-motion:no-preference){.intro{animation:appear .55s ease-out}@keyframes appear{from{opacity:.1;transform:translateY(8px)}to{opacity:1;transform:none}}}
-@media(max-width:760px){.bar{min-height:65px}.identity{font-size:1.08rem;gap:8px}.herogrid{grid-template-columns:1fr;min-height:0}.intro{padding:38px 0 0}.hero h1{font-size:clamp(4.65rem,12.8vw,6.7rem);line-height:.95;margin:16px 0}.hero h1 br{display:none}.hero h1 br:after{content:' '}.summary{max-width:32em}.city{width:100%;margin:0;align-self:auto}.city img{max-height:360px;object-fit:contain}.city figcaption{position:static;text-align:right;margin:0 0 12px}.affiliation{gap:12px}.affiliation a,.affiliation span{max-width:48%}.affiliation a{text-align:right}.cards{grid-template-columns:1fr;gap:36px}.thumb{margin-bottom:12px}.card h3{font-size:2rem}.about,.notes,.detailgrid{grid-template-columns:1fr;gap:28px}.foot{flex-wrap:wrap;justify-content:flex-start;column-gap:26px}.foot span{width:100%}.detailgrid{padding-block:28px}.back{margin-bottom:26px}.work{padding:46px 0}.sectionhead{gap:10px}.sectionhead .label{font-size:.75rem}.hero h1 .last:before{content:' '}}
-@media(max-width:495px){.bar{flex-wrap:wrap;gap:0;padding-top:12px}.identity{min-height:36px}.bar nav{width:100%;gap:24px}.labnav{margin-left:auto;border:0;padding-left:0}nav a{font-size:.9rem}.sectionhead{align-items:flex-start;flex-direction:column}.links{gap:13px}.foot{display:grid;gap:2px}.foot a{padding-block:10px}.action{margin-top:18px}.intro{padding-top:26px}.affiliation{font-size:.77rem}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+/* Base tokens adapted from dickwu/apple-design-skill.
+MIT License
 
-.city img{mix-blend-mode:lighten}
+Copyright (c) 2026 Peilin Wu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+:root {
+  color-scheme: light dark;
+
+  --bg: #ffffff;
+  --bg-2: #f2f2f7;
+  --bg-grouped: #f2f2f7;
+  --bg-cell: #ffffff;
+  --bg-elevated: #f2f2f7;
+
+  --label: #000000;
+  --label-2: rgba(60, 60, 67, 0.73);
+  --label-3: rgba(60, 60, 67, 0.3);
+  --label-4: rgba(60, 60, 67, 0.18);
+  --placeholder: rgba(60, 60, 67, 0.76);
+  --separator: rgba(60, 60, 67, 0.29);
+
+  --fill: rgba(120, 120, 128, 0.2);
+  --fill-2: rgba(120, 120, 128, 0.12);
+  --switch-off: #e9e9eb;
+  --segment-selected: #ffffff;
+  --segment-track: rgba(118, 118, 128, 0.12);
+
+  --accent: #007aff;
+  --accent-fill: #0071ec;
+  --accent-text: #0062ce;
+  --red: #ff3b30;
+  --red-fill: #de332a;
+  --green: #34c759;
+  --orange: #ff9500;
+  --gray: #8e8e93;
+
+  --glass-bg: rgba(255, 255, 255, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.6);
+  --glass-highlight: rgba(255, 255, 255, 0.7);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: ui-serif, "New York", Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --text-large-title: 2.125rem;
+  --text-title-1: 1.75rem;
+  --text-title-2: 1.375rem;
+  --text-title-3: 1.25rem;
+  --text-headline: 1.0625rem;
+  --text-body: 1.0625rem;
+  --text-callout: 1rem;
+  --text-subhead: 0.9375rem;
+  --text-footnote: 0.8125rem;
+  --text-caption-1: 0.75rem;
+  --text-caption-2: 0.6875rem;
+
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-base: 0.35s;
+  --dur-fast: 0.15s;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #000000;
+    --bg-2: #1c1c1e;
+    --bg-grouped: #000000;
+    --bg-cell: #1c1c1e;
+    --bg-elevated: #1c1c1e;
+    --label: #ffffff;
+    --label-2: rgba(235, 235, 245, 0.6);
+    --label-3: rgba(235, 235, 245, 0.3);
+    --label-4: rgba(235, 235, 245, 0.16);
+    --placeholder: rgba(235, 235, 245, 0.6);
+    --separator: rgba(84, 84, 88, 0.6);
+    --fill: rgba(120, 120, 128, 0.36);
+    --fill-2: rgba(120, 120, 128, 0.24);
+    --switch-off: #39393d;
+    --segment-selected: #636366;
+    --segment-track: rgba(118, 118, 128, 0.24);
+    --accent: #0a84ff;
+    --accent-fill: #0974df;
+    --accent-text: #3f9eff;
+    --red: #ff453a;
+    --red-fill: #d83b31;
+    --green: #30d158;
+    --orange: #ff9f0a;
+    --gray: #8e8e93;
+    --glass-bg: rgba(30, 30, 32, 0.55);
+    --glass-border: rgba(255, 255, 255, 0.12);
+    --glass-highlight: rgba(255, 255, 255, 0.12);
+  }
+}
+
+/* Keep the existing city masthead and research grid in both appearances. */
+:root {
+  --night: #0e1418;
+  --hero-text: #f6f8ef;
+  --hero-copy: #d6ddda;
+  --caption: #b8c6c4;
+  --lime: #ddf58b;
+  --paper: #fafbf7;
+  --ink: #172021;
+  --muted: #475456;
+  --status: #3e5b35;
+  --line: #c6ccc4;
+  --focus: #0062ce;
+  --gutter: max(5%, env(safe-area-inset-left), env(safe-area-inset-right));
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--paper);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #151c20;
+    --ink: #f1f5ef;
+    --muted: #c3cdca;
+    --status: #ddf58b;
+    --line: #384246;
+    --focus: #78baff;
+  }
+}
+* {box-sizing: border-box}
+body, figure, p, h1, h2, h3 {margin: 0}
+body {font-size: var(--text-body); line-height: 1.5; overflow-wrap: anywhere}
+img {width: 100%; display: block; height: auto}
+svg {flex: none}
+a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  min-width: 44px;
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: .22em;
+  transition: color var(--dur-fast), background var(--dur-fast), transform var(--dur-fast);
+}
+a:focus-visible {outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px}
+a:active {transform: scale(.98)}
+main:focus {outline: none}
+.wrap {width: min(calc(100% - 2 * var(--gutter)), 1560px); margin-inline: auto}
+.skip {position: fixed; left: 1rem; top: -100%; z-index: 5; background: var(--paper); padding: 12px 20px}
+.skip:focus {top: 1rem}
+header, .hero, footer {color: var(--hero-text); background: var(--night); --focus: var(--lime)}
+header {padding-top: env(safe-area-inset-top)}
+.bar, .affiliation, .foot, .sectionhead, .links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bar {min-height: 74px; border-bottom: 1px solid #3b4346; gap: 12px; flex-wrap: wrap}
+.identity {gap: 12px; font-size: 1.32rem; font-weight: 650; letter-spacing: -.04em}
+.mark {display: flex; align-items: end; gap: 3px; transform: skewY(-13deg); height: 23px}
+.mark i {display: block; width: 6px; height: 11px; border-radius: 1px; background: var(--lime)}
+.mark i:nth-child(2) {height: 20px}
+.mark i:nth-child(3) {height: 15px}
+nav {display: flex; align-items: center; flex-wrap: wrap; gap: 0 clamp(14px, 3vw, 52px)}
+nav a, .affiliation a, .foot a {font-size: var(--text-subhead); padding-block: 10px}
+.labnav {position: relative; color: var(--lime); padding-left: clamp(14px, 3vw, 50px)}
+.labnav::before {content: ""; position: absolute; left: 0; height: 1.2em; border-left: 1px solid #546062}
+
+/* Keep the name on two lines to the left of the illustration on wide screens. */
+.herogrid {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  align-items: center;
+  min-height: clamp(520px, 66vh, 790px);
+  position: relative;
+}
+.intro {padding-block: 55px; z-index: 1}
+.eyebrow, .label, figcaption, .affiliation {font-family: var(--font-mono)}
+.eyebrow, .label {text-transform: uppercase; letter-spacing: .08em; font-size: var(--text-footnote); line-height: 1.55}
+.eyebrow {color: var(--lime); display: flex; align-items: center; gap: 12px}
+.rule {width: 27px; height: 2px; background: var(--lime)}
+h1, h2, h3 {font-weight: 600; text-wrap: balance}
+.hero h1 {
+  font-size: clamp(4.65rem, 8.75vw, 9rem);
+  letter-spacing: -.073em;
+  line-height: .9;
+  margin: 24px 0 27px -.04em;
+}
+.sq {display: inline-block; width: .12em; height: .12em; background: var(--lime); margin-left: .1em; border-radius: 12%}
+.summary {font-size: clamp(1.08rem, 1.48vw, 1.43rem); line-height: 1.46; letter-spacing: -.012em; max-width: 30em; color: var(--hero-copy); text-wrap: pretty}
+.action {
+  gap: 12px;
+  min-height: 46px;
+  background: var(--lime);
+  color: var(--night);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  margin-top: 26px;
+  padding: 11px 21px;
+  border-radius: var(--radius-pill);
+}
+.action:focus-visible {border-radius: var(--radius-pill)}
+.city {width: 113%; margin-left: -8%; position: relative; align-self: stretch; display: grid; align-content: center}
+.city img {mix-blend-mode: lighten}
+.city figcaption {position: absolute; right: 5%; bottom: 20px; font-size: .78rem; color: var(--caption)}
+.city::before, .city::after {content: "+"; position: absolute; color: #8b9a97; font: 1.125rem var(--font-mono); top: 7%}
+.city::before {left: 5%}
+.city::after {right: 4%}
+.affiliation {border-top: 1px solid #3b4346; min-height: 58px; font-size: .86rem; color: var(--hero-copy); gap: 12px}
+.affiliation a {font-size: inherit; text-align: right}
+
+/* Each teaser is plain content. No link, hover hint, hidden detail or download. */
+.work {padding: clamp(54px, 6vw, 100px) 0}
+.sectionhead {margin-bottom: 30px; align-items: baseline; gap: 12px}
+.label {color: var(--muted)}
+h2 {font-size: clamp(2.5rem, 4.4vw, 5rem); letter-spacing: -.055em; line-height: 1.06}
+.cards {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(16px, 2.3vw, 40px)}
+.card {min-width: 0; display: flex; flex-direction: column; align-items: start}
+@supports (grid-template-rows: subgrid) {
+  .card {display: grid; grid-row: span 5; grid-template-rows: subgrid; grid-template-columns: minmax(0, 1fr)}
+}
+.thumb {width: 100%; overflow: hidden; margin-bottom: 20px; border-radius: var(--radius-md); background: var(--night)}
+.thumb img {aspect-ratio: 5 / 3; object-fit: cover}
+h3 {font-size: clamp(1.5rem, 2.28vw, 2.65rem); letter-spacing: -.042em; line-height: 1.12; margin: 8px 0 12px}
+.card p, .about p, .preview p {line-height: 1.55; color: var(--muted); text-wrap: pretty}
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--status);
+  margin-top: 16px;
+  font-size: var(--text-subhead);
+  line-height: 1.38;
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+.about {display: grid; grid-template-columns: 1fr 1.65fr; gap: 7%; padding-block: clamp(56px, 7vw, 105px); border-top: 1px solid var(--line)}
+.about p {max-width: 42em; font-size: 1.1rem; margin-bottom: 17px}
+.about .lead {font-size: clamp(1.55rem, 2.5vw, 2.8rem); line-height: 1.2; letter-spacing: -.035em; color: var(--ink); font-weight: 500}
+.links {justify-content: flex-start; gap: 0 22px; flex-wrap: wrap}
+.links a, .back {font-size: 1rem; font-weight: 500; text-decoration: underline; text-decoration-color: var(--line)}
+.links svg, .back svg {color: var(--status)}
+footer {padding-bottom: env(safe-area-inset-bottom)}
+.foot {gap: 15px; padding-block: 20px; font-size: .87rem}
+.foot b {font-size: 1.15rem; letter-spacing: -.04em}
+.foot span {color: var(--caption)}
+.preview {min-height: calc(100svh - 158px); display: flex; flex-direction: column; align-items: start; padding-block: clamp(26px, 4vw, 72px)}
+.preview > div {margin-block: auto; padding-block: clamp(48px, 8vw, 120px)}
+.preview h1 {font-size: clamp(2.7rem, 6vw, 6rem); line-height: 1.02; letter-spacing: -.06em; margin: 14px 0 24px}
+.preview p {font-size: clamp(1.125rem, 1.7vw, 1.4rem); max-width: 36em}
+.preview .status {font-size: 1.125rem; margin-top: 24px}
+@media (hover: hover) {
+  nav a:hover, .affiliation a:hover, .foot a:hover {color: var(--lime); text-decoration: underline}
+  .action:hover {background: #ebffb3}
+  .links a:hover, .back:hover {text-decoration-color: currentColor}
+}
+@media (prefers-reduced-motion: no-preference) {
+  .intro {animation: appear var(--dur-base) var(--ease-sheet)}
+  @keyframes appear {from {opacity: .65; transform: translateY(5px)}}
+  .action svg {transition: transform .2s ease-out}
+  .action:hover svg {transform: translateY(2px)}
+}
+@media (max-width: 760px) {
+  .bar {min-height: 65px}
+  .identity {font-size: 1.08rem; gap: 8px}
+  .herogrid {grid-template-columns: minmax(0, 1fr); min-height: 0}
+  .intro {padding: 38px 0 0}
+  .hero h1 {font-size: clamp(3.2rem, 15.7vw, 6.7rem); line-height: .99; margin: 16px 0 16px -.04em}
+  .hero h1 br {display: none}
+  .summary {max-width: 32em}
+  .city {width: 100%; margin: 0; align-self: auto}
+  .city img {max-height: 360px; object-fit: contain}
+  .city figcaption {position: static; text-align: right; margin: 0 0 12px}
+  .affiliation {padding-block: 4px}
+  .affiliation a, .affiliation span {max-width: 48%}
+  .cards {grid-template-columns: 1fr; row-gap: 38px}
+  .card {display: flex; grid-row: auto}
+  .thumb {margin-bottom: 14px}
+  .card h3 {font-size: clamp(1.8rem, 7.8vw, 2.15rem)}
+  .status {margin-top: 12px}
+  .about {grid-template-columns: minmax(0, 1fr); gap: 28px}
+  .foot {flex-wrap: wrap; justify-content: flex-start; gap: 0 26px}
+  .foot span {width: 100%}
+  .work {padding: 46px 0}
+  .sectionhead {gap: 10px; flex-wrap: wrap}
+  .sectionhead .label {font-size: .75rem}
+}
+@media (max-width: 495px) {
+  .bar {gap: 0; padding-top: 8px}
+  .bar nav {width: 100%; gap: 0 clamp(10px, 5vw, 24px)}
+  .labnav {margin-left: auto; padding-left: 0}
+  .labnav::before {display: none}
+  nav a {font-size: .9rem}
+  .sectionhead {align-items: flex-start; flex-direction: column; margin-bottom: 24px}
+  .links {column-gap: 16px}
+  .foot {display: grid}
+  .action {margin-top: 18px}
+  .intro {padding-top: 26px}
+  .affiliation {font-size: .77rem}
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {scroll-behavior: auto}
+  * {transition: none !important; animation: none !important}
+  a:active {transform: none}
+}
+@media (prefers-contrast: more) {
+  :root {--muted: var(--ink); --status: var(--ink); --line: var(--ink); --hero-copy: white; --caption: white}
+  a:not(.identity, .action) {text-decoration: underline}
+}
+@media (forced-colors: active) {
+  .mark i, .sq, .rule {background: CanvasText}
+  .action {border: 1px solid LinkText}
+  a:focus-visible {outline-color: Highlight}
+}
