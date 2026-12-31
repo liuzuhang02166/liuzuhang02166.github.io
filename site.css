@@ -68,15 +68,16 @@ SOFTWARE.
   --space-6: 24px;
   --space-8: 32px;
 
-  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-serif: ui-serif, "New York", Georgia, serif;
-  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  /* Typography shared with the research group's homepage. */
+  --font: Arial, Helvetica, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: "Courier New", monospace;
   --text-large-title: 2.125rem;
   --text-title-1: 1.75rem;
   --text-title-2: 1.375rem;
   --text-title-3: 1.25rem;
   --text-headline: 1.0625rem;
-  --text-body: 1.0625rem;
+  --text-body: 1rem;
   --text-callout: 1rem;
   --text-subhead: 0.9375rem;
   --text-footnote: 0.8125rem;
@@ -180,13 +181,14 @@ header {padding-top: env(safe-area-inset-top)}
   justify-content: space-between;
 }
 .bar {min-height: 74px; border-bottom: 1px solid #3b4346; gap: 12px; flex-wrap: wrap}
-.identity {gap: 12px; font-size: 1.32rem; font-weight: 650; letter-spacing: -.04em}
+.identity {gap: 12px; font: 600 1.0625rem/1.1 Georgia, "Times New Roman", serif}
 .mark {display: flex; align-items: end; gap: 3px; transform: skewY(-13deg); height: 23px}
 .mark i {display: block; width: 6px; height: 11px; border-radius: 1px; background: var(--lime)}
 .mark i:nth-child(2) {height: 20px}
 .mark i:nth-child(3) {height: 15px}
-nav {display: flex; align-items: center; flex-wrap: wrap; gap: 0 clamp(14px, 3vw, 52px)}
-nav a, .affiliation a, .foot a {font-size: var(--text-subhead); padding-block: 10px}
+nav {display: flex; align-items: center; flex-wrap: wrap; gap: 0 clamp(20px, 2.5vw, 40px)}
+nav a {font: 500 .9375rem/1.4 Arial, sans-serif; padding-block: 8px}
+.affiliation a, .foot a {padding-block: 10px}
 .labnav {position: relative; color: var(--lime); padding-left: clamp(14px, 3vw, 50px)}
 .labnav::before {content: ""; position: absolute; left: 0; height: 1.2em; border-left: 1px solid #546062}
 
@@ -199,27 +201,27 @@ nav a, .affiliation a, .foot a {font-size: var(--text-subhead); padding-block: 1
   position: relative;
 }
 .intro {padding-block: 55px; z-index: 1}
-.eyebrow, .label, figcaption, .affiliation {font-family: var(--font-mono)}
-.eyebrow, .label {text-transform: uppercase; letter-spacing: .08em; font-size: var(--text-footnote); line-height: 1.55}
+.eyebrow, figcaption {font-family: var(--font-mono)}
+.eyebrow {text-transform: uppercase; letter-spacing: .08em; font-size: .75rem; line-height: 1.35}
 .eyebrow {color: var(--lime); display: flex; align-items: center; gap: 12px}
 .rule {width: 27px; height: 2px; background: var(--lime)}
-h1, h2, h3 {font-weight: 600; text-wrap: balance}
+h1, h2, h3 {font-weight: 400; text-wrap: balance}
+h1, h2 {font-family: var(--font-serif)}
 .hero h1 {
-  font-size: clamp(4.65rem, 8.75vw, 9rem);
-  letter-spacing: -.073em;
-  line-height: .9;
-  margin: 24px 0 27px -.04em;
+  font-size: clamp(2.125rem, 3.95vw, 3.625rem);
+  letter-spacing: -.035em;
+  line-height: 1.05;
+  margin: 14px 0 1rem;
 }
 .sq {display: inline-block; width: .12em; height: .12em; background: var(--lime); margin-left: .1em; border-radius: 12%}
-.summary {font-size: clamp(1.08rem, 1.48vw, 1.43rem); line-height: 1.46; letter-spacing: -.012em; max-width: 30em; color: var(--hero-copy); text-wrap: pretty}
+.summary {font-size: 1rem; line-height: 1.55; max-width: 33em; color: var(--hero-copy); text-wrap: pretty}
 .action {
   gap: 12px;
   min-height: 46px;
   background: var(--lime);
   color: var(--night);
-  font-size: 1rem;
+  font-size: .9375rem;
   font-weight: 600;
-  letter-spacing: -.01em;
   margin-top: 26px;
   padding: 11px 21px;
   border-radius: var(--radius-pill);
@@ -231,23 +233,23 @@ h1, h2, h3 {font-weight: 600; text-wrap: balance}
 .city::before, .city::after {content: "+"; position: absolute; color: #8b9a97; font: 1.125rem var(--font-mono); top: 7%}
 .city::before {left: 5%}
 .city::after {right: 4%}
-.affiliation {border-top: 1px solid #3b4346; min-height: 58px; font-size: .86rem; color: var(--hero-copy); gap: 12px}
+.affiliation {border-top: 1px solid #3b4346; min-height: 58px; font: .9rem/1.5 Arial, sans-serif; color: var(--hero-copy); gap: 12px}
+.affiliation a, .affiliation span {text-wrap: balance}
 .affiliation a {font-size: inherit; text-align: right}
 
 /* The whole card links to its short project introduction. */
-.work {padding: clamp(54px, 6vw, 100px) 0}
-.sectionhead {margin-bottom: 30px; align-items: baseline; gap: 12px}
-.label {color: var(--muted)}
-h2 {font-size: clamp(2.5rem, 4.4vw, 5rem); letter-spacing: -.055em; line-height: 1.06}
-.cards {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(16px, 2.3vw, 40px)}
+.work {padding-block: clamp(1.5rem, 2.1vw, 2.25rem) clamp(2rem, 2.65vw, 3rem)}
+.sectionhead {margin-bottom: 1.25rem; gap: .75rem}
+.label {color: var(--muted); font: .9rem/1.4 Arial, sans-serif; text-transform: uppercase}
+h2 {font-size: clamp(1.5rem, 2vw, 1.875rem); letter-spacing: -.025em; line-height: 1.15}
+.cards {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(1rem, 1.5vw, 1.5rem)}
 .card {min-width: 0; display: flex; flex-direction: column; align-items: start; gap: 0}
 .card:focus-visible {outline-offset: 6px; border-radius: var(--radius-md)}
 .read {
   justify-self: start;
   margin-top: auto;
-  padding-top: 18px;
-  font-size: var(--text-subhead);
-  font-weight: 500;
+  padding-top: .75rem;
+  font-size: .9rem;
   text-decoration: underline;
   text-underline-offset: .25em;
 }
@@ -255,10 +257,11 @@ h2 {font-size: clamp(2.5rem, 4.4vw, 5rem); letter-spacing: -.055em; line-height:
 @supports (grid-template-rows: subgrid) {
   .card {display: grid; grid-row: span 5; grid-template-rows: subgrid; grid-template-columns: minmax(0, 1fr)}
 }
-.thumb {width: 100%; overflow: hidden; margin-bottom: 20px; border-radius: var(--radius-md); background: var(--night)}
+.thumb {width: 100%; overflow: hidden; margin-bottom: 1rem; border-radius: var(--radius-md); background: var(--night)}
 .thumb img {aspect-ratio: 5 / 3; object-fit: cover}
-h3 {font-size: clamp(1.5rem, 2.28vw, 2.65rem); letter-spacing: -.042em; line-height: 1.12; margin: 8px 0 12px}
+h3 {font: 500 clamp(.9375rem, 1.1vw, 1rem)/1.35 Arial, sans-serif; margin: .35rem 0 7px}
 .card p, .about p, .preview p {line-height: 1.55; color: var(--muted); text-wrap: pretty}
+.card p {font-size: .875rem}
 .status {
   display: inline-flex;
   align-items: center;
@@ -268,17 +271,16 @@ h3 {font-size: clamp(1.5rem, 2.28vw, 2.65rem); letter-spacing: -.042em; line-hei
   font-size: var(--text-subhead);
   line-height: 1.38;
   font-weight: 600;
-  letter-spacing: -.01em;
 }
 .about {display: grid; grid-template-columns: 1fr 1.65fr; gap: 7%; padding-block: clamp(56px, 7vw, 105px); border-top: 1px solid var(--line)}
-.about p {max-width: 42em; font-size: 1.1rem; margin-bottom: 17px}
-.about .lead {font-size: clamp(1.55rem, 2.5vw, 2.8rem); line-height: 1.2; letter-spacing: -.035em; color: var(--ink); font-weight: 500}
+.about p {max-width: 42em; font-size: 1rem; margin-bottom: 1rem}
+.about .lead {font: 400 clamp(1.125rem, 1.5vw, 1.5rem)/1.2 var(--font-serif); letter-spacing: -.02em; color: var(--ink); text-wrap: balance}
 .links {justify-content: flex-start; gap: 0 22px; flex-wrap: wrap}
 .links a, .back {font-size: 1rem; font-weight: 500; text-decoration: underline; text-decoration-color: var(--line)}
 .links svg, .back svg {color: var(--status)}
 footer {padding-bottom: env(safe-area-inset-bottom)}
-.foot {gap: 15px; padding-block: 20px; font-size: .87rem}
-.foot b {font-size: 1.15rem; letter-spacing: -.04em}
+.foot {gap: 15px; padding-block: 22px; font: .9rem/1.5 Arial, sans-serif}
+.foot b {font-weight: 600}
 .foot span {color: var(--caption)}
 body:has(.preview) {min-height: 100svh; display: flex; flex-direction: column}
 main:has(.preview) {flex: 1}
@@ -287,14 +289,15 @@ main:has(.preview) {flex: 1}
 .project-hero .back svg {color: var(--lime)}
 .project-heading {padding-block: clamp(40px, 9svh, 124px) clamp(48px, 10svh, 136px)}
 .project-heading h1 {
-  font-size: clamp(2.7rem, 6.45vw, 6.8rem);
-  line-height: 1.02;
-  letter-spacing: -.062em;
-  margin: 20px 0 0 -.035em;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.125rem, 4vw, 3.25rem);
+  line-height: 1.07;
+  letter-spacing: -.025em;
+  margin: 14px 0 0;
 }
 .project-copy {padding-block: clamp(36px, 7svh, 92px)}
-.project-copy p {font-size: clamp(1.125rem, 1.7vw, 1.4rem); max-width: 36em}
-.preview .status {font-size: 1.125rem; margin-top: 24px}
+.project-copy p {font-size: 1rem; max-width: 40em}
+.preview .status {font-size: 1rem; margin-top: 24px}
 @media (hover: hover) {
   .card:hover .read {text-decoration-thickness: 2px}
   nav a:hover, .affiliation a:hover, .foot a:hover {color: var(--lime); text-decoration: underline}
@@ -309,17 +312,29 @@ main:has(.preview) {flex: 1}
   .action svg {transition: transform .2s ease-out}
   .action:hover svg {transform: translateY(2px)}
 }
+@media (max-width: 1150px) {
+  nav {column-gap: 1rem}
+  nav a {font-size: .94rem}
+}
+@media (max-width: 1050px) {
+  .identity {font-size: 1rem}
+}
+@media (min-width: 761px) and (max-width: 850px) {
+  nav {column-gap: .625rem}
+  nav a {font-size: .875rem}
+  .identity {font-size: .9375rem}
+}
 @media (max-width: 760px) {
   .project-heading {padding-block: clamp(28px, 5svh, 48px) clamp(36px, 6svh, 56px)}
-  .project-heading h1 {font-size: clamp(2.6rem, 12vw, 4.25rem); margin-top: 15px}
   .project-copy {padding-block: 32px 44px}
   .bar {min-height: 65px}
-  .identity {font-size: 1.08rem; gap: 8px}
+  .identity {gap: 8px}
+  nav a {font-size: clamp(.8rem, 3.6vw, .96rem)}
   .herogrid {grid-template-columns: minmax(0, 1fr); min-height: 0}
   .intro {padding: 38px 0 0}
-  .hero h1 {font-size: clamp(3.2rem, 15.7vw, 6.7rem); line-height: .99; margin: 16px 0 16px -.04em}
+  .hero h1 {font-size: clamp(1.75rem, 7.9vw, 2.675rem)}
   .hero h1 br {display: none}
-  .summary {max-width: 32em}
+  .summary, .about p:not(.lead), .project-copy p {font-size: .9375rem}
   .city {width: 100%; margin: 0; align-self: auto}
   .city img {max-height: 360px; object-fit: contain}
   .city figcaption {position: static; text-align: right; margin: 0 0 12px}
@@ -328,27 +343,28 @@ main:has(.preview) {flex: 1}
   .cards {grid-template-columns: 1fr; row-gap: 38px}
   .card {display: flex; grid-row: auto}
   .thumb {margin-bottom: 14px}
-  .card h3 {font-size: clamp(1.8rem, 7.8vw, 2.15rem)}
   .status {margin-top: 12px}
   .about {grid-template-columns: minmax(0, 1fr); gap: 28px}
   .foot {flex-wrap: wrap; justify-content: flex-start; gap: 0 26px}
   .foot span {width: 100%}
-  .work {padding: 46px 0}
-  .sectionhead {gap: 10px; flex-wrap: wrap}
-  .sectionhead .label {font-size: .75rem}
+  .sectionhead {flex-wrap: wrap}
+  .sectionhead .label {font-size: .875rem}
 }
 @media (max-width: 495px) {
   .bar {gap: 0; padding-top: 8px}
   .bar nav {width: 100%; gap: 0 clamp(10px, 5vw, 24px)}
   .labnav {margin-left: auto; padding-left: 0}
   .labnav::before {display: none}
-  nav a {font-size: .9rem}
-  .sectionhead {align-items: flex-start; flex-direction: column; margin-bottom: 24px}
+  .sectionhead {align-items: flex-start; flex-direction: column; row-gap: .375rem}
   .links {column-gap: 16px}
   .foot {display: grid}
   .action {margin-top: 18px}
   .intro {padding-top: 26px}
-  .affiliation {font-size: .77rem}
+  .affiliation {font-size: .875rem}
+}
+@media (max-width: 360px) {
+  .identity {font-size: .875rem}
+  nav a {font-size: .75rem}
 }
 @media (prefers-reduced-motion: reduce) {
   :root {scroll-behavior: auto}
