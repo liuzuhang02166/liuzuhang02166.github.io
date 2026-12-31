@@ -172,7 +172,7 @@ main:focus {outline: none}
 .wrap {width: min(calc(100% - 2 * var(--gutter)), 1560px); margin-inline: auto}
 .skip {position: fixed; left: 1rem; top: -100%; z-index: 5; background: var(--paper); padding: 12px 20px}
 .skip:focus {top: 1rem}
-header, .hero, footer {color: var(--hero-text); background: var(--night); --focus: var(--lime)}
+header, .hero, .project-hero, footer {color: var(--hero-text); background: var(--night); --focus: var(--lime)}
 header {padding-top: env(safe-area-inset-top)}
 .bar, .affiliation, .foot, .sectionhead, .links {
   display: flex;
@@ -280,10 +280,20 @@ footer {padding-bottom: env(safe-area-inset-bottom)}
 .foot {gap: 15px; padding-block: 20px; font-size: .87rem}
 .foot b {font-size: 1.15rem; letter-spacing: -.04em}
 .foot span {color: var(--caption)}
-.preview {min-height: calc(100svh - 158px); display: flex; flex-direction: column; align-items: start; padding-block: clamp(26px, 4vw, 72px)}
-.preview > div {margin-block: auto; padding-block: clamp(48px, 8vw, 120px)}
-.preview h1 {font-size: clamp(2.7rem, 6vw, 6rem); line-height: 1.02; letter-spacing: -.06em; margin: 14px 0 24px}
-.preview p {font-size: clamp(1.125rem, 1.7vw, 1.4rem); max-width: 36em}
+body:has(.preview) {min-height: 100svh; display: flex; flex-direction: column}
+main:has(.preview) {flex: 1}
+.project-hero .wrap {padding-top: clamp(12px, 2vw, 32px)}
+.project-hero .back {color: var(--hero-copy); text-decoration-color: #586569}
+.project-hero .back svg {color: var(--lime)}
+.project-heading {padding-block: clamp(40px, 9svh, 124px) clamp(48px, 10svh, 136px)}
+.project-heading h1 {
+  font-size: clamp(2.7rem, 6.45vw, 6.8rem);
+  line-height: 1.02;
+  letter-spacing: -.062em;
+  margin: 20px 0 0 -.035em;
+}
+.project-copy {padding-block: clamp(36px, 7svh, 92px)}
+.project-copy p {font-size: clamp(1.125rem, 1.7vw, 1.4rem); max-width: 36em}
 .preview .status {font-size: 1.125rem; margin-top: 24px}
 @media (hover: hover) {
   .card:hover .read {text-decoration-thickness: 2px}
@@ -300,6 +310,9 @@ footer {padding-bottom: env(safe-area-inset-bottom)}
   .action:hover svg {transform: translateY(2px)}
 }
 @media (max-width: 760px) {
+  .project-heading {padding-block: clamp(28px, 5svh, 48px) clamp(36px, 6svh, 56px)}
+  .project-heading h1 {font-size: clamp(2.6rem, 12vw, 4.25rem); margin-top: 15px}
+  .project-copy {padding-block: 32px 44px}
   .bar {min-height: 65px}
   .identity {font-size: 1.08rem; gap: 8px}
   .herogrid {grid-template-columns: minmax(0, 1fr); min-height: 0}
